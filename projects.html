@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="IntegratIQ projects — SA Forge, HumanizeERP and IntegraCI.ON." />
+  <title>Projects — IntegratIQ</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="projects-page">
+<header class="topbar" id="home">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html" aria-label="IntegratIQ home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="brand-word">Integrat<span>IQ</span></span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="mainnav" aria-label="Toggle navigation">☰</button>
+    <nav id="mainnav" class="mainnav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a class="active" href="projects.html">Projects</a>
+      <a href="index.html#publications">Publications</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-icons">
+      <button id="themeToggle" class="icon-button" title="Toggle theme" aria-label="Toggle theme">◐</button>
+      <a class="icon-button github" href="https://github.com/IllyaUA" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">GH</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="projects-hero">
+  <div class="projects-hero-wrap">
+    <p class="kicker">SELECTED PROJECTS</p>
+    <h1>Projects with purpose</h1>
+    <p>Working demonstrations and product concepts built around a common theme: making complex technical systems easier to understand, integrate, validate and operate.</p>
+    <div class="project-jump">
+      <a href="#sa-forge">SA Forge</a>
+      <a href="#humanizeerp">HumanizeERP</a>
+      <a href="#integracion">IntegraCI.ON</a>
+    </div>
+  </div>
+</section>
+
+<section class="project-detail-section" id="sa-forge">
+  <div class="project-detail-wrap">
+    <div class="project-detail-heading">
+      <div>
+        <p class="kicker">SOLUTION ARCHITECTURE</p>
+        <h2>SA Forge</h2>
+        <p class="project-subtitle">From discovery to delivery — architecture knowledge that stays structured and usable.</p>
+      </div>
+      <span class="detail-status ready">Demo ready · 2 versions</span>
+    </div>
+
+    <div class="detail-grid">
+      <div class="detail-main">
+        <p>SA Forge is a solution-architecture workspace for capturing requirements, assumptions, interfaces, risks, architecture decisions and delivery knowledge as one connected project model rather than a collection of disconnected documents.</p>
+        <div class="flow-line" aria-label="SA Forge flow">
+          <span>Discover</span><b>→</b><span>Validate</span><b>→</b><span>Architect</span><b>→</b><span>Risk</span><b>→</b><span>SOW</span><b>→</b><span>Deliver</span>
+        </div>
+        <h3>Demo-ready forms</h3>
+        <div class="variant-grid">
+          <article><strong>Static architecture package</strong><p>A lightweight, portable version for individual work, workshops, project preparation and handover.</p></article>
+          <article><strong>Team / Enterprise Web UI</strong><p>A shared version for collaborative architecture work, structured project knowledge and delivery continuity across a team.</p></article>
+        </div>
+      </div>
+      <aside class="detail-aside">
+        <h3>What belongs here</h3>
+        <ul>
+          <li>Discovery and requirements capture</li>
+          <li>System context and architecture diagrams</li>
+          <li>Interfaces and dependencies</li>
+          <li>Assumptions, risks and validation</li>
+          <li>Architecture decisions and evidence</li>
+          <li>SOW / delivery preparation</li>
+          <li>Knowledge continuity into implementation</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="project-detail-section alt-detail" id="humanizeerp">
+  <div class="project-detail-wrap">
+    <div class="project-detail-heading">
+      <div>
+        <p class="kicker">WORKFLOW INTEGRATION</p>
+        <h2>HumanizeERP</h2>
+        <p class="project-subtitle">A human-centred integration layer around ERP workflows.</p>
+      </div>
+      <span class="detail-status ready">Demo ready · 2 workflows</span>
+    </div>
+
+    <div class="detail-grid">
+      <div class="detail-main">
+        <p>HumanizeERP explores how operational ERP processes can be exposed as focused, task-oriented workflows instead of forcing every user through a large ERP interface. The demo currently contains two working workflows and a modular gateway / worker approach for integration.</p>
+        <div class="flow-line" aria-label="HumanizeERP integration flow">
+          <span>ERP API / OData</span><b>→</b><span>Gateway</span><b>→</b><span>Workflow</span><b>→</b><span>Task UI</span><b>→</b><span>Audit / Result</span>
+        </div>
+        <div class="scope-note">
+          <strong>Integration boundary</strong>
+          <p>HumanizeERP consumes existing, authorised ERP API or OData endpoints. Creating, extending or taking responsibility for the ERP system's own API/OData exposure is not part of the default scope. That work remains with the customer's ERP team, implementation partner or vendor unless separately agreed.</p>
+        </div>
+      </div>
+      <aside class="detail-aside">
+        <h3>What belongs here</h3>
+        <ul>
+          <li>Focused business workflows</li>
+          <li>JSON-schema driven forms</li>
+          <li>OData / REST adapters</li>
+          <li>Workflow orchestration</li>
+          <li>Role-oriented task interfaces</li>
+          <li>Validation and audit trail</li>
+          <li>On-premise / Docker deployment</li>
+        </ul>
+        <h3 class="aside-second">Not by default</h3>
+        <ul>
+          <li>ERP core customisation</li>
+          <li>ERP vendor internals</li>
+          <li>Building missing ERP API endpoints</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<div id="integrityci" class="legacy-project-anchor" aria-hidden="true"></div>
+<section class="project-detail-section" id="integracion">
+  <div class="project-detail-wrap">
+    <div class="project-detail-heading">
+      <div>
+        <p class="kicker">CONTROLLED SOFTWARE DELIVERY</p>
+        <h2 class="integracion-brand">Integra<span class="brand-ci">CI</span><span class="brand-on">.ON</span></h2>
+        <p class="project-subtitle">Continuous Integration. Continuous Integrity.</p>
+        <p class="project-subtitle">Guardrails for code change, automated testing, database integrity and controlled deployment.</p>
+      </div>
+      <span class="detail-status build">Under construction · 1st demo ready</span>
+    </div>
+
+    <div class="detail-grid">
+      <div class="detail-main">
+        <p>IntegraCI.ON is a reference implementation for small and mid-sized software teams that need stronger release discipline without turning delivery into bureaucracy. The first demo combines Git-based change control, automated checks, database safety tests, deployment gates and recovery-oriented validation.</p>
+        <div class="flow-line wide-flow" aria-label="IntegraCI.ON pipeline">
+          <span>Commit / MR</span><b>→</b><span>Deterministic checks</span><b>→</b><span>Tests</span><b>→</b><span>Data guardrails</span><b>→</b><span>Optional AI review</span><b>→</b><span>Gate</span><b>→</b><span>Deploy &amp; verify</span>
+        </div>
+
+        <h3>Optional AI-assisted review layer</h3>
+        <p>The deterministic pipeline remains the foundation. An additional review stage can be adapted to the customer's approved tooling and security policy for code review, test analysis, change explanation or suggested remediation.</p>
+        <div class="tool-chips" aria-label="Possible customer-selected AI review tools">
+          <span>OpenAI Codex</span><span>Claude</span><span>Sourcegraph</span><span>Qodo</span><span>GitHub Copilot</span><span>CodeRabbit</span><span>Bito AI</span><span>Amazon Q Developer</span>
+        </div>
+        <p class="fine-print">Integration would use the provider's supported API, CLI, webhook or MCP interface where available. The exact provider is customer-selected; the project is not tied to one AI vendor.</p>
+      </div>
+      <aside class="detail-aside">
+        <h3>What belongs here</h3>
+        <ul>
+          <li>GitLab / Git-based delivery workflow</li>
+          <li>Automated unit and integration tests</li>
+          <li>Database write / NULL / NaN guards</li>
+          <li>Pre-deployment validation</li>
+          <li>Backup and recovery verification</li>
+          <li>Audit-friendly release evidence</li>
+          <li>Optional AI-assisted code review</li>
+          <li>Customer-specific quality gates</li>
+        </ul>
+        <h3 class="aside-second">Design principle</h3>
+        <p class="aside-copy">AI may add review depth, but it does not replace deterministic tests, permissions, database constraints or human approval where those controls matter.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="project-cta">
+  <div class="project-detail-wrap project-cta-inner">
+    <div>
+      <p class="kicker">DISCUSS A USE CASE</p>
+      <h2>Use the project as a starting point, not a fixed package.</h2>
+      <p>Each project can be adapted into a workshop, architecture proof, pilot or implementation engagement around the customer's existing systems and constraints.</p>
+    </div>
+    <a class="cta" href="https://www.linkedin.com/in/iglavatskyi" target="_blank" rel="noopener">Connect on LinkedIn →</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-wrap">
+    <div class="footer-brand">Integrat<span>IQ</span></div>
+    <div>© 2026 IntegratIQ · Dr. Illia Glavatskyi</div>
+    <div class="footer-links"><a href="https://www.linkedin.com/in/iglavatskyi" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.researchgate.net/profile/Illya-Glavatskyy" target="_blank" rel="noopener">ResearchGate</a><a href="https://github.com/IllyaUA" target="_blank" rel="noopener">GitHub</a></div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
