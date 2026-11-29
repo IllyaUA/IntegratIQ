@@ -61,3 +61,40 @@ html.dark .projects-page{background:#0e2637}html.dark .projects-hero{background:
 
 /* v4: IntegraCI.ON product wordmark */
 .integracion-brand .brand-ci{color:#176fa9}.integracion-brand .brand-on{color:#a66a09}html.dark .integracion-brand .brand-ci{color:#82c9f4}html.dark .integracion-brand .brand-on{color:#f4c35c}.legacy-project-anchor{scroll-margin-top:72px}
+
+/* Dark mode hero — matches actual html.dark theme and class names */
+html.dark .hero { background: linear-gradient(90deg, #111b2e, #152138); }
+html.dark .hero-art { filter: brightness(.75) saturate(.9); }
+html.dark .hero-art::after { background: none; }
+html.dark .hero-fade {
+  background: linear-gradient(90deg, #111b2e 0%, #152138 38%, rgba(21,33,56,.85) 45%, rgba(21,33,56,.35) 55%, transparent 66%);
+  pointer-events: none;
+}
+html.dark .hero h1, html.dark .hero h2,
+html.dark .disciplines, html.dark .role,
+html.dark .tagline, html.dark .eyebrow { color: #dfe9f9; }
+html.dark .hero h1 span, html.dark .brand-word span,
+html.dark .tagline span { color: #f0b548; }
+html.dark .eyebrow b { background: #80b6e9; }
+html.dark .profile-links a, html.dark .future-link {
+  background: #18263d;
+  border-color: #293c5b;
+  color: #dfe9f9;
+  box-shadow: none;
+}
+html.dark .profile-links a:hover, html.dark .profile-links a:focus-visible {
+  background: #223550;
+  border-color: #80b6e9;
+  color: #fff;
+}
+html.dark .hero .arrow, html.dark .hero .globe { color: #80b6e9; }
+html.dark .topbar { background: #152138; border-color: #24334c; }
+html.dark .icon-button:hover { background: #223550; }
+@media (max-width: 780px) {
+  html.dark .hero-fade {
+    background: linear-gradient(180deg, #111b2e 0%, #152138 46%, rgba(21,33,56,.6) 56%, transparent 72%);
+  }
+  html.dark .mainnav { background: #152138; }
+  html.dark .menu-toggle { color: #dfe9f9; }
+}
+/* End dark mode hero */
