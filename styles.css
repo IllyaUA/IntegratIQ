@@ -136,3 +136,28 @@ html.dark .contact-links .arrow,html.dark .contact-links .globe{color:#80b6e9}
  .hero .disciplines { margin-bottom:18px; }
  .hero .role { margin-bottom:16px; }
 }
+
+/* v9 — native document scrolling and sticky-header anchor offsets */
+html {
+  scroll-behavior: auto;
+  scroll-padding-top: 70px;
+  overflow-y: auto;
+}
+body { overflow: visible; }
+#services, .project-detail-section, .legacy-project-anchor {
+  scroll-margin-top: 0;
+}
+/* A mobile menu may scroll internally if it is taller than the viewport;
+   the document itself is never scroll-locked. */
+@media (max-width:780px) {
+  html { scroll-padding-top: 72px; }
+  .mainnav.open { max-height: calc(100dvh - 60px); overflow-y: auto; }
+}
+.mainnav a:focus-visible, .footer-links a:focus-visible, .project-jump a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+/* Keep both contact controls readable on narrow mobile screens. */
+@media (max-width: 360px) {
+  .contact-links .profile-links { grid-template-columns: minmax(0, 1fr); }
+}
