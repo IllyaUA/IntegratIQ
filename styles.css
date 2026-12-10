@@ -105,7 +105,7 @@ html.dark .icon-button:hover { background: #223550; }
 .hero .disciplines{margin:0 0 34px}
 .hero h1.person-name{font-size:clamp(2rem,2.7vw,2.75rem);letter-spacing:-.025em;line-height:1.15;margin:0 0 8px}
 .hero .role{margin:0 0 28px}
-.hero .tagline{text-align:left;width:auto;margin:0;line-height:1.5}
+.hero .tagline{text-align:center;width:100%;margin:0 auto;line-height:1.5}
 .contact-links{margin-top:24px;width:min(440px,100%)}
 .contact-links .profile-links,.contact-links .future-link{width:100%}
 .contact-links .future-link{margin-top:12px}
@@ -120,3 +120,19 @@ html.dark .contact-links .arrow,html.dark .contact-links .globe{color:#80b6e9}
  .hero .tagline{font-size:1rem}
 }
 @media(max-width:480px){.brand-logo{height:38px}.hero-copy{padding-top:32px}.hero .disciplines{margin-bottom:22px}.hero h1.person-name{font-size:1.85rem}.hero .role{margin-bottom:20px}.contact-links .profile-links{grid-template-columns:1fr 1.17fr}}
+
+/* v7 — restore hero wordmark; use geometrically centered vector icons */
+.round-icon { display:grid; place-items:center; flex:none; }
+.round-icon svg { display:block; width:30px; height:30px; margin:0; }
+.project-top .round-icon svg { width:26px; height:26px; }
+.hero h1.hero-wordmark { font-size:clamp(3.45rem,5.25vw,5.25rem); line-height:.95; margin:0 0 12px; }
+.hero h2.person-name { font-size:clamp(2rem,2.7vw,2.75rem); letter-spacing:-.025em; line-height:1.15; margin:0 0 8px; }
+.hero .disciplines { margin-bottom:26px; }
+.hero .role { margin-bottom:22px; }
+@media(max-width:780px){
+ .hero h1.hero-wordmark { font-size:clamp(3.1rem,9vw,4rem); }
+ .hero h2.person-name { font-size:clamp(1.7rem,5vw,2rem); }
+ .hero-copy { padding-top:24px; }
+ .hero .disciplines { margin-bottom:18px; }
+ .hero .role { margin-bottom:16px; }
+}
