@@ -161,3 +161,34 @@ body { overflow: visible; }
 @media (max-width: 360px) {
   .contact-links .profile-links { grid-template-columns: minmax(0, 1fr); }
 }
+
+
+/* v10 — publications: scientific research and independent fiction */
+.publications-intro { align-items:start; }
+.publications-intro p:not(.kicker) { color:#496b8b; margin:0 0 12px; font-size:1.04rem; line-height:1.5; }
+.publication-link { color:#0b67c7; text-decoration:none; font-weight:600; overflow-wrap:anywhere; }
+.publication-link:hover { text-decoration:underline; }
+.publishing-heading { margin:36px 0 16px; }
+.publishing-heading h3 { margin:5px 0 0; font-size:1.45rem; color:var(--navy); font-weight:600; }
+.book-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+.book-card { display:flex; flex-direction:column; min-width:0; padding:24px; border-top:3px solid #d6a64d; }
+.book-card .book-genre { margin:0 0 11px; color:#496b8b; font:500 .78rem/1.45 var(--sans); }
+.book-card h4 { color:var(--navy); margin:0 0 8px; font-size:1.8rem; line-height:1.15; }
+.book-card .book-tagline { color:#735313; font-style:italic; margin:0 0 14px; line-height:1.4; }
+.book-card .book-description { color:#496b8b; margin:0 0 22px; line-height:1.55; }
+.book-link { display:inline-flex; align-items:center; justify-content:space-between; align-self:flex-start; gap:20px; border:1px solid #bad8e8; border-radius:6px; background:#fff; color:#0b5da9; text-decoration:none; padding:9px 14px; margin-top:auto; font-size:.95rem; }
+.book-link:hover { background:#e9f7fd; border-color:#81b4d7; }
+.book-link:focus-visible,.publication-link:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+html.dark .publications-intro p:not(.kicker),html.dark .book-card .book-description,html.dark .book-card .book-genre { color:#adc5d4; }
+html.dark .publications-section .kicker { color:#a5c1d5; }
+html.dark .publishing-heading h3,html.dark .book-card h4 { color:#e6f4fb; }
+html.dark .book-card { border-top-color:#c49b4c; }
+html.dark .book-card .book-tagline { color:#f0c77b; }
+html.dark .publication-link { color:#9bd4ff; }
+html.dark .book-link { background:#18263d; border-color:#496b8b; color:#dfe9f9; }
+html.dark .book-link:hover { background:#223550; border-color:#80b6e9; }
+@media (max-width:780px) {
+  .book-grid { grid-template-columns:1fr; gap:14px; }
+  .book-card { padding:20px; }
+  .publishing-heading { margin-top:28px; }
+}

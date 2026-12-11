@@ -1,7 +1,7 @@
-# IntegratIQ — complete source v8
+# IntegratIQ — v10
 
-Extract all files directly into the GitHub Pages repository root (not a nested folder). Keep `.nojekyll` and the `assets` directory. Preview with `python -m http.server 8000`, then open http://localhost:8000/. The header logo, hero and Contact changes are present in the HTML itself. Asset URLs carry v=8 to avoid old cached CSS/JS/images. Commit and push to the configured Pages branch. The future commercial website link is intentionally inactive. No live repository changes were made.
+Based on the stable v9 release. Only index.html and styles.css change in this update. The Publications section separates scientific publications (ResearchGate) from independent fiction (The Residual and The Seventh Anomaly), with the supplied Amazon links. No remote images or scripts are embedded.
 
-Restored hero wordmark and replaced homepage icon glyphs with centered inline SVGs.
+Extract into the repository root, preserving .git. Preview using `python -m http.server 8000`. Commit and push when satisfied.
 
-V8: centered hero tagline; optional large wordmark commented out; personal name restored as H1. SVG icons and header logo retained.
+The Amazon listings could not be independently retrieved; book descriptions are short editorial summaries, not copied Amazon descriptions. Actual book covers can be added later.
